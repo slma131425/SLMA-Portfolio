@@ -1,0 +1,1 @@
+Place your profile photo in this folder and update the profile-placeholder block in index.html to use it.
